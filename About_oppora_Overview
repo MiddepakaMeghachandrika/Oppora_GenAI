@@ -1,0 +1,59 @@
+🚀 Introducing OPPO﻿RA – My No-Code Multi-Agent AI Project!
+
+Can AI help us identify trustworthy opportunities, prepare for career goals, and answer questions using its own knowledge base?
+
+That's the idea behind Oppora, a No-Code AI-powered project I built using n8n, Gemini AI, and Retrieval-Augmented Generation (RAG).
+
+💡 Oppora brings three AI capabilities together:
+
+🔐 1. Trust Agent – Evaluate Before You Trust
+
+Not every email that looks genuine is trustworthy.
+
+The Trust Agent helps users:
+
+- Evaluate whether the sender's email address matches the claimed organization.
+- Analyze email content for suspicious or misleading information.
+- Identify potential red flags.
+- Make more informed decisions before responding or clicking links.
+
+🎯 2. Career Agent – Turn Career Goals into Action Plans
+
+Finding a job opportunity is only the first step. Preparing for it is equally important.
+
+For example, if a user is interested in a Data Analyst role, the Career Agent can:
+
+- Identify relevant skills and knowledge areas.
+- Suggest important topics to learn.
+- Generate a structured study roadmap.
+- Break career preparation into actionable steps.
+
+🤖 3. RAG-Based Chatbot – Ask Oppora Anything
+
+I also integrated Retrieval-Augmented Generation (RAG) to create a chatbot that answers questions about Oppora using its dedicated knowledge base.
+
+Instead of relying only on general LLM knowledge, the chatbot retrieves relevant information from the knowledge base to generate context-aware answers about Oppora.
+
+🛠️ Technologies & Concepts:
+
+- n8n – No-Code Workflow Automation
+- Google Gemini – LLM Integration
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and Multi-Agent Workflows
+- Prompt Engineering
+- Knowledge Base Integration
+
+🌱 What I learned while building Oppora:
+
+This project helped me explore how AI agents, automation, and RAG can be combined to solve different real-world problems.
+
+I also learned that building AI applications is not always about writing thousands of lines of code. Understanding the problem, designing the workflow, choosing the right tools, and structuring prompts are equally important.
+
+Three capabilities. One AI-powered platform. A practical step towards building useful AI applications.
+
+Excited to keep learning, experimenting, and building! 🚀
+
+#Oppora #AIAgents #NoCodeAI #n8n #RAG #RetrievalAugmentedGeneration #GoogleGemini #GenerativeAI #PromptEngineering #AIProjects #BuildingInPublic
+
+live demo link:
+https://oppora-1.ai.studio/
